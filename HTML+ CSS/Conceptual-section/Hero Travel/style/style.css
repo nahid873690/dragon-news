@@ -1,0 +1,85 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+img{
+    max-width:100%;
+}
+.container{
+    max-width:1250px;
+    margin:auto;
+}
+/* Navigation /header */
+nav{
+    display:flex;
+    justify-content: space-between;
+    gap:10px;
+    padding:7px 2px;
+}
+nav>div{
+    display: flex;
+    gap:5px;
+    align-items:center;
+}
+nav>div>img{
+    width:50px;
+    height:auto;
+}
+nav>div>h1{
+    font-weight:700;
+    font-size:26px;
+}
+nav>div>h1>span{
+    color:#ff5400;
+}
+nav >ul{
+    display: flex;
+    gap:5px;
+    align-items:center;
+    list-style: none;
+}
+nav>ul li a{
+    color:rgba(66,66,71,1);
+    text-decoration: none;
+   
+
+/* Banner /hero */
+.banner-section{
+    background-image:linear-gradient(rgba(0,0,0,0.515)), url(../assets/img/Group\ 13\ \(1\)\ \(1\).png);
+    
+    min-height:500px;
+}
+.banner-section >div >h2{
+    font-weight:700;
+    font-size:32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.banner-section>div{
+    background-color:green;
+     
+}
+.section-header{
+    margin-bottom:13px;
+    text-align: center;
+    max-width:650px;
+    margin:auto;
+}
+.section-header h2{
+    font-size:35px;
+    font-weight:700;
+    margin-bottom:8px;
+}
+
+/* grid */
+.destination{
+    display: grid;
+    grid-template-columns: repeat(1fr);
+}
+.destination img{
+    height:100%;
+    width:100%;
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns:repeat(6, 1fr);
+            grid-template-rows:repeat(6, 200px);
+            gap:3px;
+        }
+        img{
+            height:100%;
+            width:100%;
+        }
+        .bg-layout{
+            grid-column: span 6;
+            grid-row: span 2;
+        }
+        .normal-layout{
+            grid-column:span 2;
+            grid-row:span 2;
+        }
+        .wide-layout{
+            grid-column: span 2;
+            grid-row : span 1;
+        }
+        .small-layout{
+            grid-column: span 1;
+            grid-row :span 1;
+        }
+        @media screen and (max-width:576px){
+            .container{
+                display:grid;
+                grid-template-columns: repeat(1,1fr);
+            }
+            .bg-layout,
+            .normal-layout,
+            .wide-layout,
+            .small-layout{
+                grid-column: span 1;
+                grid-row:span 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="bg-layout">
+            <img src="images/A.jpg" alt="">
+        </div>
+        <div class="normal-layout">
+            <img src="images/B.jpg" alt="">
+        </div>
+        <div class="normal-layout">
+            <img src="images/C.jpg" alt="">
+        </div>
+        <div class="wide-layout">
+            <img src="images/D.jpg" alt="">
+        </div>
+        <div class="wide-layout">
+            <img src="images/E.jpg" alt="">
+        </div>
+        <div class="normal-layout">
+            <img src="images/F.jpg" alt="">
+        </div>
+        <div class="">
+            <img src="images/G.jpg" alt="">
+        </div>
+        <div class="">
+            <img src="images/G.jpg" alt="">
+        </div>
+        
+        <div class="normal-layout">
+            <img src="images/I.jpg" alt="">
+        </div>
+         <div class="samll-layout">
+            <img src="images/G.jpg" alt="">
+        </div>
+         <div class="samll-layout">
+            <img src="images/G.jpg" alt="">
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+import React, { use } from 'react';
+import PricingCard from '../pricingCard/PricingCard';
+
+const PricingOptions = ({pricingPromise}) => {
+    const pricingData = use(pricingPromise);
+   
+    return (
+        <div>
+            <h2 className='text-5xl'>Get our Membership</h2>
+            <div>
+                {
+                    pricingData.map(pricing => <PricingCard
+                    key={pricing.id}
+                    pricing={pricing}
+                    ></PricingCard>)
+                }
+            </div>
+        </div>
+    );
+};
+
+export default PricingOptions;

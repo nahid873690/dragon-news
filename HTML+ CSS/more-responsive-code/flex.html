@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Flex</title>
+    <style>
+        .container{
+            display:flex;
+            gap:30px;
+        }
+        .box{
+            background-color: teal;
+            padding:20px;
+            border-radius: 10px;
+            color:white;
+        }
+        .items{
+            width:100px;
+            padding:10px;
+            background-color:tomato;
+        }
+        .box-container{
+            display:flex;
+            flex-wrap:wrap;
+            gap:30px;
+        }
+        @media screen and (max-width:576px){
+            .container{
+                flex-direction:column;
+            }
+            .items{
+                width:100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h2>Lets Explore Flex</h2>
+    <div class="container">
+        <!-- .box>h3{box-$}+p{lorem}  -->
+        <div class="box">
+            <h3>box-1</h3>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Officiis, tempora. Commodi voluptate accusantium iste doloremque non iure sapiente optio sed, corporis numquam est. Fugit aliquid tempora cumque deserunt commodi obcaecati?</p>
+        </div>
+        <div class="box">
+            <h3>box-2</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio consequuntur ratione suscipit! Ad, commodi praesentium tempora aspernatur repellendus, fugiat, provident deserunt labore incidunt consequuntur nisi rem quos vero nam illo!</p>
+        </div>
+    </div>
+    <div class="box-container">
+        <div class="items">box-1</div>
+        <div class="items">box-2</div>
+        <div class="items">box-3</div>
+        <div class="items">box-4</div>
+        <div class="items">box-5</div>
+        <div class="items">box-6</div>
+        <div class="items">box-7</div>
+        <div class="items">box-8</div>
+        <div class="items">box-9</div>
+        <div class="items">box-10</div>
+        <div class="items">box-11</div>
+        <div class="items">box-12</div>
+    </div>
+</body>
+</html>
